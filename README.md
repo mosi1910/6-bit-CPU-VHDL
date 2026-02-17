@@ -76,9 +76,10 @@ Simulation results demonstrate correct sequencing, data flow, and control behavi
 
 ```
 6-bit-CPU-VHDL/
-├── src/        # RTL source files (CPU, ALU, FSM, Register File, ...)
-├── tb/         # Testbench files
-├── docs/       # Project report and diagrams (Persian)
+├── assembler/  # Assembler source file (Python)
+├── docs/       # Project report (Persian)
+├── src/        # RTL source file (VHDL)
+├── tb/         # Testbench file
 └── README.md
 ```
 
