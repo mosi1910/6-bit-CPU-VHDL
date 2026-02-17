@@ -100,6 +100,6 @@ This project was completed during the undergraduate program as part of a hardwar
 
 ---
 
-## License
+## 🔒 License
 
 This project is provided for educational purposes. You may reuse or modify the code with proper attribution.
