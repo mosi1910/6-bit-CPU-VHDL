@@ -79,7 +79,6 @@ Simulation results demonstrate correct sequencing, data flow, and control behavi
 ├── src/        # RTL source files (CPU, ALU, FSM, Register File, ...)
 ├── tb/         # Testbench files
 ├── docs/       # Project report and diagrams (Persian)
-├── waveforms/  # Simulation waveforms (optional)
 └── README.md
 ```
 
