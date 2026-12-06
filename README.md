@@ -1,6 +1,6 @@
-# ⚙️ 6-bit CPU Design in VHDL
+#  6-bit CPU Design in VHDL
 
-## 📘 Overview
+##  Overview
 
 This repository contains the design and simulation of an **educational 6-bit CPU** implemented at the **RTL level** using VHDL. The project was developed as part of an undergraduate *Hardware–Software Co-Design* course and focuses on demonstrating core computer architecture concepts such as datapath design, control logic, instruction execution, and verification via simulation.
 
@@ -8,7 +8,7 @@ The CPU is multi‑cycle and FSM‑controlled, with a custom instruction set arc
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 * Custom **6-bit Instruction Set Architecture (ISA)**
 * Multi-cycle CPU with explicit **Fetch / Decode / Execute** phases
@@ -19,7 +19,7 @@ The CPU is multi‑cycle and FSM‑controlled, with a custom instruction set arc
 
 ---
 
-## 🧱 Architecture Overview
+##  Architecture Overview
 
 The CPU consists of the following main components:
 
@@ -34,7 +34,7 @@ The control logic is implemented as a **finite state machine (FSM)** that orches
 
 ---
 
-## 🧠 Instruction Set Architecture (ISA)
+##  Instruction Set Architecture (ISA)
 
 | Opcode | Instruction | Description                         |
 | -----: | ----------- | ----------------------------------- |
@@ -50,7 +50,7 @@ The control logic is implemented as a **finite state machine (FSM)** that orches
 
 ---
 
-## 🔁 Control Flow
+##  Control Flow
 
 Instruction execution is divided into the following stages:
 
@@ -62,7 +62,7 @@ Each stage may span one or more clock cycles depending on the instruction type.
 
 ---
 
-## 🧪 Simulation and Verification
+##  Simulation and Verification
 
 * A dedicated **testbench** is provided
 * Functional correctness verified using waveform analysis
@@ -72,7 +72,7 @@ Simulation results demonstrate correct sequencing, data flow, and control behavi
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 6-bit-CPU-VHDL/
@@ -85,13 +85,13 @@ Simulation results demonstrate correct sequencing, data flow, and control behavi
 
 ---
 
-## 🎓 Academic Context
+##  Academic Context
 
 This project was completed during the undergraduate program as part of a hardware–software co-design curriculum. A detailed academic report (written in Persian) is available in the `docs/` directory.
 
 ---
 
-## 🚀 Possible Extensions
+##  Possible Extensions
 
 * Pipeline implementation
 * FPGA synthesis and timing analysis
@@ -100,6 +100,6 @@ This project was completed during the undergraduate program as part of a hardwar
 
 ---
 
-## 🔒 License
+##  License
 
 This project is provided for educational purposes. You may reuse or modify the code with proper attribution.
