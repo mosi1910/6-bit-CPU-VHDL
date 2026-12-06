@@ -23,12 +23,12 @@ The CPU is multi‑cycle and FSM‑controlled, with a custom instruction set arc
 
 The CPU consists of the following main components:
 
-* **Program Counter (PC)** – 6-bit instruction address register
-* **Instruction Register (IR)** – Holds the current instruction
-* **Register File** – 4 general-purpose 6-bit registers (R0–R3)
-* **ALU** – Performs arithmetic and logical operations
-* **Control Unit (FSM)** – Manages instruction sequencing and control signals
-* **Memory Interface** – Instruction and data access
+* **Program Counter (PC)** - 6-bit instruction address register
+* **Instruction Register (IR)** - Holds the current instruction
+* **Register File** - 4 general-purpose 6-bit registers (R0–R3)
+* **ALU** - Performs arithmetic and logical operations
+* **Control Unit (FSM)** - Manages instruction sequencing and control signals
+* **Memory Interface** - Instruction and data access
 
 The control logic is implemented as a **finite state machine (FSM)** that orchestrates instruction execution over multiple cycles.
 
@@ -54,9 +54,9 @@ The control logic is implemented as a **finite state machine (FSM)** that orches
 
 Instruction execution is divided into the following stages:
 
-1. **Fetch** – Instruction is loaded from memory
-2. **Decode** – Opcode and operands are extracted
-3. **Execute** – ALU operation, branching, or register update
+1. **Fetch** - Instruction is loaded from memory
+2. **Decode** - Opcode and operands are extracted
+3. **Execute** - ALU operation, branching, or register update
 
 Each stage may span one or more clock cycles depending on the instruction type.
 
@@ -87,7 +87,7 @@ Simulation results demonstrate correct sequencing, data flow, and control behavi
 
 ##  Academic Context
 
-This project was completed during the undergraduate program as part of a hardware–software co-design curriculum. A detailed academic report (written in Persian) is available in the `docs/` directory.
+This project was completed during the undergraduate program as part of a hardware-software co-design curriculum. A detailed academic report (written in Persian) is available in the `docs/` directory.
 
 ---
 
