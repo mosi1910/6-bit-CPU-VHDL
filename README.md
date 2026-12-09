@@ -20,6 +20,21 @@ MUL, DIV, and POW extend the base course instruction set.
 
 Compile the [CPU RTL](src/cpu_div_pow.vhd) and then the [testbench](tb/cpu_TB.vhd) in a VHDL simulator. Simulate the testbench entity `cpu_TB_div_pow` and inspect the clock, reset, memory address, and memory data waveforms. The [original simulation script](tb/cpu_TB_runtest.do) uses paths from the original course project. Point its compile steps at the files linked above if you reuse it.
 
+### GHDL smoke test
+
+From the repository root, run these commands with GHDL installed:
+
+```bash
+ghdl -a --std=08 src/cpu_div_pow.vhd tb/cpu_TB.vhd
+ghdl -e --std=08 cpu_TB_div_pow
+ghdl -r --std=08 cpu_TB_div_pow --assert-level=error --stop-time=201us
+```
+
+Look for `TB: Simulation finished.` in the output. CI checks for that
+marker and fails on simulation errors. The testbench supplies a sample
+instruction sequence and reports execution activity for waveform inspection.
+The smoke test checks that the simulation completes.
+
 The repository also includes a [Python assembler](assembler/assembler.py) with its own Tiny16 instruction format. Run `python3 assembler/assembler.py --help` to see its options. The VHDL testbench is the entry point for simulating the 6-bit CPU.
 
 [Read the project report in Persian](docs/Report%20%28Persian%29.pdf).

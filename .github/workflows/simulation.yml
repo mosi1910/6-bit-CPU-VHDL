@@ -1,0 +1,29 @@
+name: VHDL simulation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install GHDL
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ghdl
+      - name: Run the CPU testbench
+        run: |
+          set -o pipefail
+          ghdl -a --std=08 src/cpu_div_pow.vhd tb/cpu_TB.vhd
+          ghdl -e --std=08 cpu_TB_div_pow
+          ghdl -r --std=08 cpu_TB_div_pow --assert-level=error --stop-time=201us | tee simulation.log
+          grep -F 'TB: Simulation finished.' simulation.log
